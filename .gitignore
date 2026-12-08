@@ -1,0 +1,29 @@
+# CCS / build
+Debug/
+Release/
+*.out
+*.map
+*.xml
+*.mk
+*.d
+.clangd/
+
+# Python
+__pycache__/
+*.pyc
+**/venv*/
+**/.venv/
+
+# data
+Dataset/RawRecordings
+
+# TI proprietary TINIE quantization library - obtain from TI, not redistributed
+Scripts/training/tinie_quantization_utd_092025/*
+!Scripts/training/tinie_quantization_utd_092025/README.md
+
+
+# compiled/training artifacts and run logs
+artifacts_*.tar
+artifacts_*_extracted/
+*.log
+gui_log.txt
