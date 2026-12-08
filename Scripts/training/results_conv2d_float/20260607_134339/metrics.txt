@@ -1,0 +1,13 @@
+dataset=dataset_30_all
+mode=float
+scale_factor=4096.0
+scheduler=cosine
+epochs=200
+best_epoch=16
+batch=128
+lr=5e-05
+label_smoothing=0.01
+weight_decay=0.001
+val_best_acc=0.942820
+test_acc=0.978349
+test_acc_2025-12-20=0.978349

@@ -1,0 +1,27 @@
+{
+  "train_days": [
+    "2026-05-07_MamadRamon",
+    "2026-05-11_Room1016"
+  ],
+  "val_days": [
+    "2026-05-11_Room1016",
+    "2026-05-12_MamadRamon"
+  ],
+  "test_days": [
+    "2026-05-12_Room1016"
+  ],
+  "group_by": "session_folder",
+  "counts": {
+    "train": 10155,
+    "val": 10066,
+    "test": 5084,
+    "train_class_counts": {
+      "0": 5079,
+      "1": 5076
+    },
+    "val_class_counts": {
+      "0": 5390,
+      "1": 4676
+    }
+  }
+}

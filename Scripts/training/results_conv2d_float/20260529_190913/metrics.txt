@@ -1,0 +1,14 @@
+dataset=dataset_yolo_labeled
+mode=float
+scale_factor=1.0
+scheduler=cosine
+epochs=100
+best_epoch=8
+batch=128
+lr=5e-05
+label_smoothing=0.01
+weight_decay=0.001
+val_best_acc=0.771116
+test_acc=0.775773
+test_acc_2026-05-24_MamadMusic=0.882769
+test_acc_2026-05-25_MamadRamon=0.671705

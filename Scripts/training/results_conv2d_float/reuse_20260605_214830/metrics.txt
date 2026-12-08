@@ -1,0 +1,7 @@
+mode=float
+scale_factor=4096.0
+checkpoint=C:\Users\anksi\Documents\workspace_ccstheia\Model Scripts\results_conv2d_float\20260605_194501\best_bn_float.ckpt
+fp_rate=0.003371
+fn_rate=0.023980
+test_acc=0.986769
+test_acc_2025-12-20=0.986769

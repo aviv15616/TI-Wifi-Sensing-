@@ -1,0 +1,17 @@
+dataset=../OutRoomDataset_clutterfix
+mode=float
+scale_factor=1
+scheduler=cosine
+epochs=100
+best_epoch=32
+batch=128
+lr=5e-05
+label_smoothing=0.01
+weight_decay=0.001
+val_best_acc=0.936831
+test_acc=0.955897
+test_fn_pct=2.1514
+test_fp_pct=6.6693
+test_acc_2026-06-11_2026-06-11=0.955897
+test_fn_pct_2026-06-11_2026-06-11=2.1514
+test_fp_pct_2026-06-11_2026-06-11=6.6693

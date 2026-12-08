@@ -1,0 +1,13 @@
+dataset=C:/Users/anksi/Documents/workspace_ccstheia/Model Scripts/dataset_yolo_labeled
+mode=float
+scale_factor=4096.0
+scheduler=cosine
+epochs=50
+best_epoch=2
+batch=128
+lr=5e-05
+label_smoothing=0.01
+weight_decay=0.001
+val_best_acc=0.980686
+test_acc=0.428371
+test_acc_2026-05-12_MamadRamon=0.428371

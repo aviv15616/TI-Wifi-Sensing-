@@ -1,0 +1,27 @@
+dataset=C:/Users/anksi/Documents/workspace_ccstheia/Model Scripts/dataset_yolo_labeled
+mode=float
+scale_factor=1.0
+scheduler=cosine
+epochs=50
+best_epoch=11
+batch=128
+lr=5e-05
+label_smoothing=0.01
+weight_decay=0.001
+train_acc_at_best_epoch=0.682358
+val_best_acc=0.857965
+fp_rate=1.000000
+fn_rate=0.214824
+test_acc=0.395015
+test_acc_2026-05-13_MamadRamon=0.395015
+
+[TRAIN_RECORDINGS]
+2026-05-11_MamadRamon
+2026-05-11_Room1016
+
+[VAL_RECORDINGS]
+2026-05-12_MamadRamon
+2026-05-12_Room1016
+
+[TEST_RECORDINGS]
+2026-05-13_MamadRamon

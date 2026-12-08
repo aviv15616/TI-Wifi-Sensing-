@@ -1,0 +1,17 @@
+dataset=../OutRoomDataset
+mode=float
+scale_factor=1
+scheduler=cosine
+epochs=100
+best_epoch=9
+batch=128
+lr=5e-05
+label_smoothing=0.01
+weight_decay=0.001
+val_best_acc=0.895712
+test_acc=0.955034
+test_fn_pct=3.1488
+test_fp_pct=6.2172
+test_acc_2026-06-11_2026-06-11=0.955034
+test_fn_pct_2026-06-11_2026-06-11=3.1488
+test_fp_pct_2026-06-11_2026-06-11=6.2172
